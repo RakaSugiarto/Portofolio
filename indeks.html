@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrical Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">EE.Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content fade-in-up">
+            <div class="circuit-decoration"></div>
+            <h1>Hello, I'm <span class="highlight">Raka</span></h1>
+            <p class="tagline">Electrical Engineering Student <br> Sensors | Control Systems | Embedded Systems</p>
+            <a href="#projects" class="btn primary-btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text fade-in-up">
+                    <p>
+                        I am an Electrical Engineering student with a deep passion for bridging the gap between physical
+                        systems and digital control.
+                        My academic journey focuses on understanding how the world works through sensors and
+                        interpreting that data to create precise control systems.
+                    </p>
+                    <p>
+                        I specialize in embedded systems, working with microcontrollers to build intelligent devices.
+                        Whether it's optimizing a PID execution loop or designing a custom PCB, I love the challenge of
+                        engineering robust solutions.
+                    </p>
+                </div>
+                <div class="about-stats fade-in-up">
+                    <div class="stat-card">
+                        <h3>3+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category fade-in-up">
+                    <h3>Core</h3>
+                    <ul class="skill-list">
+                        <li>Electronics Design</li>
+                        <li>Circuit Analysis</li>
+                        <li>Signal Processing</li>
+                        <li>Control Theory</li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in-up">
+                    <h3>Embedded & Hardware</h3>
+                    <ul class="skill-list">
+                        <li>Arduino / AVR</li>
+                        <li>ESP32 / ESP8266</li>
+                        <li>FPGA (Verilog/VHDL)</li>
+                        <li>PCB Design (KiCad/Eagle)</li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in-up">
+                    <h3>Control & Automation</h3>
+                    <ul class="skill-list">
+                        <li>PID Control</li>
+                        <li>PLC Programming</li>
+                        <li>MATLAB / Simulink</li>
+                        <li>Industrial Internet of Things (IIoT)</li>
+                    </ul>
+                </div>
+                <div class="skill-category fade-in-up">
+                    <h3>Software</h3>
+                    <ul class="skill-list">
+                        <li>C / C++</li>
+                        <li>Python</li>
+                        <li>HTML / CSS / JS</li>
+                        <li>Git / Version Control</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+
+            <!-- Dynamic Showcase Container (Hidden Initially) -->
+            <div id="dynamic-showcase" class="featured-showcase fade-in-up" style="display: none;">
+                <div class="showcase-img-container">
+                    <img id="showcase-img" src="" alt="Featured Showcase" class="showcase-img">
+                </div>
+                <div class="showcase-content">
+                    <h3 id="showcase-title">Project Title</h3>
+                    <div id="showcase-metrics" class="showcase-metrics">
+                        <!-- Metrics injected via JS -->
+                    </div>
+                    <div id="showcase-tags" class="project-tags">
+                        <!-- Tags injected via JS -->
+                    </div>
+                    <a href="javascript:void(0);" onclick="openModal('project1-modal')"
+                        class="btn primary-btn btn-view-case" style="align-self: flex-start;">View Full
+                        Documentation</a>
+                </div>
+            </div>
+
+            <!-- Grid Projects -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in-up">
+                    <div class="card-img">
+                        <img src="placeholder-system-diagram.jpg" alt="Sortir Buah"
+                            onerror="this.src='https://via.placeholder.com/400x250/1e293b/0ea5e9?text=Image+Placeholder'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistem Monitoring & Kendali Sortir Buah</h3>
+                        <p class="impact-statement">Akurasi massa >95%, operasional jarak jauh realtime via sistem
+                            Android.</p>
+                        <div class="project-tags">
+                            <span>IoT</span>
+                            <span>ESP32</span>
+                            <span>C</span>
+                            <span>AI</span>
+                            <span>Raspberry Pi</span>
+                        </div>
+                        <!-- Hidden data for showcase -->
+                        <div class="doc-preview" style="display:none;">
+                            <div class="data-problem">Inefisiensi sortir manual & kurangnya data real-time.</div>
+                            <div class="data-solution">Sistem berbasis ESP32 + Load Cell dengan kendali Android native.
+                            </div>
+                            <div class="data-result">Akurasi massa >95%, operasional jarak jauh realtime.</div>
+                        </div>
+                        <button class="btn secondary-btn btn-quick-view" onclick="featureProject(this)">Feature
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in-up">
+                    <div class="card-img">
+                        <img src="placeholder-robot.jpg" alt="Self-Balancing Robot"
+                            onerror="this.src='https://via.placeholder.com/400x250/1e293b/0ea5e9?text=Hardware+Photo'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Self-Balancing Robot</h3>
+                        <p class="impact-statement">Achieved stable ±2° balance using optimized PID loop execution on an
+                            8-bit AVR.</p>
+                        <div class="project-tags">
+                            <span>Robotics</span>
+                            <span>PID</span>
+                            <span>Arduino</span>
+                        </div>
+                        <!-- Hidden data for showcase -->
+                        <div class="doc-preview" style="display:none;">
+                            <div class="data-problem">Difficulty in stabilizing a highly non-linear dynamic inverted
+                                pendulum system.</div>
+                            <div class="data-solution">MPU6050 feedback into a 100Hz optimized PID loop on Arduino Nano.
+                            </div>
+                            <div class="data-result">Steady state error &lt;2&deg;, quick disturbance recovery within
+                                0.5s.</div>
+                        </div>
+                        <button class="btn secondary-btn btn-quick-view" onclick="featureProject(this)">Feature
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in-up">
+                    <div class="card-img">
+                        <img src="placeholder-weather.jpg" alt="Wireless Weather Station"
+                            onerror="this.src='https://via.placeholder.com/400x250/1e293b/0ea5e9?text=Data+Graph'">
+                    </div>
+                    <div class="project-content">
+                        <h3>Wireless Weather Station</h3>
+                        <p class="impact-statement">Deployed 3 remote sensor nodes with 6-month battery life via deep
+                            sleep.</p>
+                        <div class="project-tags">
+                            <span>Sensors</span>
+                            <span>LoRa</span>
+                            <span>Low Power</span>
+                        </div>
+                        <!-- Hidden data for showcase -->
+                        <div class="doc-preview" style="display:none;">
+                            <div class="data-problem">High power consumption and limited range in remote field data
+                                collection.</div>
+                            <div class="data-solution">BME280 sensor data processed by ESP32 in deep sleep, transmitted
+                                via RFM95 (LoRa).</div>
+                            <div class="data-result">5km LOS range, &lt;10uA sleep current extending battery life to 6
+                                months.</div>
+                        </div>
+                        <button class="btn secondary-btn btn-quick-view" onclick="featureProject(this)">Feature
+                            Project</button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card fade-in-up">
+                    <div class="card-img">
+                        <img src="placeholder-fpga.jpg" alt="FPGA Traffic Light"
+                            onerror="this.src='https://via.placeholder.com/400x250/1e293b/0ea5e9?text=Block+Diagram'">
+                    </div>
+                    <div class="project-content">
+                        <h3>FPGA Traffic Light Controller</h3>
+                        <p class="impact-statement">Designed reliable finite state machine using Verilog on Altera
+                            Cyclone IV.</p>
+                        <div class="project-tags">
+                            <span>FPGA</span>
+                            <span>Verilog</span>
+                            <span>Digital Logic</span>
+                        </div>
+                        <!-- Hidden data for showcase -->
+                        <div class="doc-preview" style="display:none;">
+                            <div class="data-problem">Unwanted glitch states and hazards in traditional combinational
+                                logic controllers.</div>
+                            <div class="data-solution">Synchronous Moore FSM design with strict state transitions
+                                programmed in Verilog.</div>
+                            <div class="data-result">0 glitch states, &lt;1% logic utilization, inherently safe failure
+                                modes.</div>
+                        </div>
+                        <button class="btn secondary-btn btn-quick-view" onclick="featureProject(this)">Feature
+                            Project</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content fade-in-up">
+                <p>Interested in collaborating or discussing control systems? Reach out!</p>
+                <div class="contact-links">
+                    <a href="mailto:email@example.com" class="btn primary-btn">Email Me</a>
+                    <a href="https://github.com/" target="_blank" class="btn secondary-btn">GitHub Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Raka.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
